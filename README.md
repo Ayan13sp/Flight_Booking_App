@@ -4,6 +4,9 @@ A flight-deals booking app built with **Spring Boot** and **React**. Admins publ
 flight deals; customers book them with their name and phone number (no account needed). Deal
 changes reach every open browser instantly over WebSockets.
 
+**Live demo:** https://book-my-flight-3ff2.onrender.com
+<sub>(Hosted on a free tier: the first request after a period of inactivity can take up to a minute while the server wakes up.)</sub>
+
 ![Customer view](docs/home.png)
 
 <details>
