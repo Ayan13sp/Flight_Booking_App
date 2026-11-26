@@ -120,6 +120,12 @@ The app runs with zero configuration locally. In production, activate the `prod`
 | `ADMIN_PASSWORD`         | Admin password (required in prod) |
 | `PORT`                   | HTTP port (default `8080`) |
 
+## Deployment
+
+Deployed on **Render** (Docker web service) with a **Neon** serverless PostgreSQL database.
+`render.yaml` is a Render Blueprint describing the service; on creation Render prompts for the
+database and admin credentials. Every push to `main` triggers an automatic redeploy.
+
 ## Project structure
 
 ```

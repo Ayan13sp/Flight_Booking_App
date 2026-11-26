@@ -23,4 +23,5 @@ RUN useradd --system app
 USER app
 COPY --from=backend /app/build/libs/bookings.jar app.jar
 EXPOSE 8080
-ENTRYPOINT ["java", "-XX:MaxRAMPercentage=75", "-jar", "app.jar"]
+# Tuned for small (512 MB) containers
+ENTRYPOINT ["java", "-XX:MaxRAMPercentage=60", "-XX:+UseSerialGC", "-Xss512k", "-jar", "app.jar"]
